@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.png" alt="Sill" width="100%"></p>
+<p align="center"><img src="docs/banner.png?v=7d1ad46" alt="Sill" width="100%"></p>
 
 # Sill
 
