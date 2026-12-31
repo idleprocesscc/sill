@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.png" alt="Sill" width="100%"></p>
+
 # Sill
 
 一只趴在你窗口边上的小毛孩。
