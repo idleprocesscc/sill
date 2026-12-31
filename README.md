@@ -39,6 +39,10 @@ macOS 13+，Apple 芯片和 Intel 都行。win 支持10、11，装上就能用�
 
 ---
 
+nerolette 和 Claude 一起做的。
+
+Made by nerolette and Claude.
+
 源码公开，非商用：[PolyForm Noncommercial 1.0.0](LICENSE.md)。个人用、学习、改着玩、非营利组织用都可以，拿去商用请先联系。第三方代码的许可见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 
 Source-available for noncommercial use under [PolyForm Noncommercial 1.0.0](LICENSE.md). Third-party notices: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
