@@ -1,0 +1,4 @@
+- insert:
+    - id: sill-mates
+      name: '@local/sill-mates'
+      config: {}

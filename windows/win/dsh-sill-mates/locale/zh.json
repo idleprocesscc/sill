@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sill 桌宠搭档",
+    "description": "把 DeepSeek Harness 当前会话报给 Sill，让 Windows 桌宠自动在「陪谁干活」里列出，并跟随选中会话的开工、等待、出错和完成状态。只报主会话，不含子代理。每 1.5 秒把会话 id、标题、工作目录、状态、工具类型和时间写到 %APPDATA%\\Sill\\deepseek-agents.json，不写提示词和工具内容。停用插件后会删除快照，Sill 就不再显示 DeepSeek 会话。"
+  }
+}

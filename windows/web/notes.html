@@ -1,0 +1,16 @@
+﻿<!doctype html><meta charset="utf-8"><style>
+*{-webkit-user-drag:none}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent;-webkit-user-select:none;user-select:none;cursor:default;
+  font-family:"Segoe UI Variable Text","Segoe UI","Microsoft YaHei UI","PingFang SC","Hiragino Sans GB",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none}
+#rows{position:absolute;left:0;top:0;width:4000px;height:8000px;pointer-events:none}
+.row{position:absolute;display:inline-block;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45;color:#4a2a22}
+.row.off{opacity:.42;text-decoration:line-through;text-decoration-color:rgba(74,42,34,.55)}
+#ed{position:absolute;display:none;box-sizing:border-box;border:0;outline:0;resize:none;background:transparent;color:#4a2a22;caret-color:#4a2a22;
+  font:600 12.5px/1.45 inherit;padding:0;margin:0;overflow:hidden;-webkit-user-select:text;user-select:text;font-family:inherit}
+#x{position:absolute;left:0;top:0;width:17px;height:17px;border-radius:50%;background:rgba(74,42,34,.94);display:none;align-items:center;justify-content:center}
+#x.hot{background:#d95438}
+</style><canvas id="c"></canvas><div id="rows"></div><textarea id="ed" spellcheck="false"></textarea>
+<div id="x"><svg width="13" height="13" viewBox="0 0 14 14"><path d="M4 4l6 6M10 4l-6 6" fill="none" stroke="#fffaf0" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+<script src="notes.js"></script>
+

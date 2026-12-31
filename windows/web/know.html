@@ -1,0 +1,185 @@
+<!doctype html><meta charset="utf-8"><style>
+*{-webkit-user-drag:none}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent;-webkit-user-select:none;user-select:none;cursor:default}
+.card{position:absolute;box-sizing:border-box;border-radius:13px;overflow:hidden;transition:left .08s}
+.glass.dark{background:rgba(44,44,48,.92);color:rgba(255,255,255,.92);box-shadow:0 0 0 .5px rgba(255,255,255,.16) inset,0 3px 10px rgba(0,0,0,.34)}
+.glass.light{background:rgba(250,250,250,.95);color:rgba(0,0,0,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.12) inset,0 3px 10px rgba(0,0,0,.18)}
+.card > *{position:absolute;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .wrap{white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;line-height:15px}
+.dot{position:absolute;box-sizing:border-box;border-radius:50%;background:rgba(74,42,34,.94);display:flex;align-items:center;justify-content:center}
+.dot.hot{background:#d95438}
+.dot svg{display:block}
+.n{position:absolute;font:600 10px "Segoe UI Variable Text","Segoe UI","Microsoft YaHei UI",system-ui,sans-serif;color:#fffaf0;background:rgba(74,42,34,.94);border-radius:8px;padding:0 6px;line-height:15px;height:15px}
+</style><div id="root"></div>
+<script>
+(() => {
+  const post = (m) => window.chrome?.webview?.postMessage(m);
+  const UI = '"Segoe UI Variable Text","Segoe UI","Microsoft YaHei UI","PingFang SC",system-ui,sans-serif';
+  const TB = `600 12px ${UI}`, TF = `400 11.5px ${UI}`, MONO = `500 11.5px "Cascadia Mono",Consolas,ui-monospace,monospace`;
+  const P = 10, LG = 15, IN = 10 + 15 + 7;
+  const root = document.getElementById("root");
+  const mc = document.createElement("canvas").getContext("2d");
+  const wide = (t, f) => {
+    mc.font = f;
+    return Math.ceil(mc.measureText(t).width) + 2;
+  };
+  function lines(t, f, w) {
+    mc.font = f;
+    let n = 1, cur = "";
+    for (const tok of t.match(/[\u3000-\u9fff\uac00-\ud7af\uff00-\uffef]|[^\s\u3000-\u9fff\uac00-\ud7af\uff00-\uffef]+|\s+/g) || []) {
+      const next = cur + tok;
+      if (mc.measureText(next).width > w && cur.trim()) {
+        n++;
+        cur = tok.trimStart();
+      } else cur = next;
+    }
+    return n;
+  }
+  function dim(s) {
+    if (s.kind === "key") return [Math.ceil(IN + 17 + wide(s.body, MONO) + 26 + P), 34];
+    const one = s.body.replace(/\n/g, " "), w = wide(one, TB);
+    if (w <= 128) return [Math.ceil(IN + w + P), 34];
+    return [IN + 150 + P, Math.ceil(Math.min(Math.ceil(lines(one, TF, 148) * 15), 49) + 17)];
+  }
+  const SVG = { key: '<path fill="currentColor" fill-rule="evenodd" d="M4.6 1a3.6 3.6 0 0 1 1 7.06V9h1.6v1.5H5.6V12h1.6v1.4H5.6L4.6 14l-1-.6V8.06A3.6 3.6 0 0 1 4.6 1Zm0 1.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z" transform="rotate(-45 7 7) translate(2.2 0)"/>', x: '<path d="M4 4l6 6M10 4l-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>', list: '<circle cx="3" cy="3.5" r="1.1" fill="currentColor"/><circle cx="3" cy="7" r="1.1" fill="currentColor"/><circle cx="3" cy="10.5" r="1.1" fill="currentColor"/><path d="M6 3.5h6M6 7h6M6 10.5h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' };
+  const svg = (n, px, color = "#fffaf0") => `<svg width="${px}" height="${px}" viewBox="0 0 14 14" style="color:${color}">${SVG[n]}</svg>`;
+  function face(s, w, h) {
+    const d = document.createElement("div");
+    d.className = "card glass " + theme;
+    Object.assign(d.style, { width: w + "px", height: h + "px" });
+    const X = IN, W2 = w - X - P, add = (html) => d.insertAdjacentHTML("beforeend", html);
+    const text = (t, x, y, ww, hh, f, cls = "") => {
+      const e = document.createElement("p");
+      e.className = cls;
+      Object.assign(e.style, { left: x + "px", top: y + "px", width: ww + "px", height: hh + "px", font: f, lineHeight: hh > 18 ? "15px" : hh + "px" });
+      e.textContent = t;
+      d.appendChild(e);
+      return e;
+    };
+    if (s.icon) add(`<img src="data:image/png;base64,${s.icon}" style="left:${P}px;top:${s.kind === "t" && h > 34 ? 9 : (Math.min(h, 34) - LG) / 2}px;width:${LG}px;height:${LG}px">`);
+    if (s.kind === "key") {
+      add(`<span style="left:${X}px;top:10px;width:14px;height:14px">${svg("key", 14, "#f19a38")}</span>`);
+      text(s.body, X + 17, 9.5, W2 - 17, 16, MONO);
+    } else {
+      const one = s.body.replace(/\n/g, " ");
+      if (h <= 34) text(one, X, 9, W2 + 4, 16, TB);
+      else {
+        const e = text(one, X, 8, W2, h - 14, TF, "wrap");
+        e.style.webkitLineClamp = String(Math.max(1, Math.floor((h - 14) / 15)));
+      }
+    }
+    root.appendChild(d);
+    return d;
+  }
+  let rows = [], top = 0, cells = [], hot = -1, theme = "dark", W = 0, H = 0, fw = 0, xb = null, nb = null, acc = 0;
+  function lay() {
+    root.textContent = "";
+    cells = [];
+    hot = -1;
+    const R = rows.slice(top, top + 3);
+    const Z = R.map((r) => {
+      const z = dim(r);
+      return [z[0], rows.length > 1 ? Math.min(z[1], 34) : z[1]];
+    });
+    fw = Math.max(...Z.map((z) => z[0]));
+    const hh = Z.reduce((a, z) => a + z[1] + 4, 0) - 4;
+    W = 8 + fw + (R.some((r) => r.n > 1) ? 26 : 2);
+    H = hh + 11;
+    let y = 9;
+    R.forEach((r, i) => {
+      const f = face(r, fw, Z[i][1]);
+      Object.assign(f.style, { left: "6px", top: y + "px" });
+      let a = null;
+      if (r.n > 1) {
+        a = document.createElement("div");
+        a.className = "dot";
+        Object.assign(a.style, { left: 6 + fw + 4 + "px", top: y + Z[i][1] / 2 - 10 + "px", width: "20px", height: "20px", display: "none" });
+        a.innerHTML = svg("list", 12);
+        a.title = r.n + "";
+        root.appendChild(a);
+      }
+      cells.push({ f, a, y, h: Z[i][1] });
+      y += Z[i][1] + 4;
+    });
+    if (rows.length > 3) {
+      nb = document.createElement("div");
+      nb.className = "n";
+      nb.textContent = `${top + 1}–${top + R.length} / ${rows.length}`;
+      root.appendChild(nb);
+      const w = wide(nb.textContent, `600 10px ${UI}`) + 12;
+      Object.assign(nb.style, { left: 6 + fw - w + "px", top: H - 14 + "px" });
+    }
+    xb = document.createElement("div");
+    xb.className = "dot";
+    Object.assign(xb.style, { width: "17px", height: "17px", display: "none" });
+    xb.innerHTML = svg("x", 11);
+    root.appendChild(xb);
+    post({ size: [W, H] });
+  }
+  const inR = (x, y, l, t, w, h, d = 0) => x >= l - d && y >= t - d && x < l + w + d && y < t + h + d;
+  const xr = () => hot >= 0 ? [0, cells[hot].y - 8, 17, 17] : null;
+  function point(x, y) {
+    let i = -1;
+    if (x != null) {
+      const q2 = xr();
+      i = cells.findIndex((c, k) => inR(x, y, 0, c.y - 2, W, c.h + 4) || q2 && k === hot && inR(x, y, ...q2, 4));
+    }
+    if (i !== hot) {
+      hot = i;
+      cells.forEach((c, k) => {
+        if (c.a) c.a.style.display = k === i ? "" : "none";
+        c.f.style.left = (k === i ? 8 : 6) + "px";
+      });
+      if (i >= 0) Object.assign(xb.style, { left: "0px", top: cells[i].y - 8 + "px", display: "" });
+      else xb.style.display = "none";
+    }
+    const q = xr(), h = x != null && q != null && inR(x, y, ...q, 3);
+    xb.classList.toggle("hot", h);
+    return h;
+  }
+  addEventListener("pointermove", (e) => point(e.clientX, e.clientY));
+  addEventListener("pointerleave", () => point(null, null));
+  addEventListener("pointerdown", (e) => {
+    if (e.button !== 0) return;
+    const x = e.clientX, y = e.clientY;
+    if (point(x, y)) {
+      post({ hush: 1 });
+      return;
+    }
+    for (let i = 0; i < cells.length; i++) {
+      const c = cells[i];
+      if (c.a && inR(x, y, 6 + fw + 4, c.y + c.h / 2 - 10, 20, 20, 4)) {
+        post({ fill: top + i, all: 1 });
+        return;
+      }
+      if (inR(x, y, 6, c.y, fw + 2, c.h)) {
+        post({ fill: top + i, all: 0 });
+        return;
+      }
+    }
+  });
+  addEventListener("wheel", (e) => {
+    if (rows.length <= 3) return;
+    acc += -e.deltaY;
+    if (Math.abs(acc) < 18) return;
+    const k = acc < 0 ? 1 : -1;
+    acc = 0;
+    const q = Math.min(Math.max(0, top + k), rows.length - 3);
+    if (q === top) return;
+    top = q;
+    lay();
+  }, { passive: true });
+  addEventListener("contextmenu", (e) => e.preventDefault());
+  addEventListener("dragstart", (e) => e.preventDefault());
+  window.know = { show(o) {
+    rows = o.rows || [];
+    theme = o.theme || "dark";
+    top = 0;
+    acc = 0;
+    if (rows.length) lay();
+  }, state() {
+    return { rows: rows.length, top, hot, size: [W, H] };
+  } };
+  post({ ready: 1 });
+})();
+</script>

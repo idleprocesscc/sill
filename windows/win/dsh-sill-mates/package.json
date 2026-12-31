@@ -1,0 +1,25 @@
+{
+  "name": "@local/sill-mates",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reports DeepSeek Harness sessions and permission requests to the Sill Windows desktop pet.",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

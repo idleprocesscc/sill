@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sill mates",
+    "description": "Reports active DeepSeek Harness sessions to Sill so its Windows desktop pet automatically lists them under 陪谁干活 and follows the selected session's working, waiting, error, and finished states. Only root sessions are included. Every 1.5 seconds it writes the session id, title, working directory, state, tool kind, and timestamps to %APPDATA%\\Sill\\deepseek-agents.json; no prompts or tool contents are written. Turning this plugin off removes that snapshot and Sill stops seeing DeepSeek sessions."
+  }
+}

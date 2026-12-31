@@ -1,0 +1,1810 @@
+[
+ {
+  "id": "wallis",
+  "kind": "radio",
+  "name": "瓦利斯 · 群岛一台",
+  "line": "法属小岛，一万来人",
+  "tz": "Pacific/Wallis",
+  "lat": -13.28,
+  "lng": -176.17,
+  "url": "https://wallisetfutuna.ice.infomaniak.ch/wallisetfutuna-128.mp3",
+  "mean": -16.7,
+  "fm": 87.7,
+  "from": {
+   "zh": "瓦利斯岛",
+   "en": "Wallis Island",
+   "ja": "ウォリス島"
+  }
+ },
+ {
+  "id": "tonga",
+  "kind": "radio",
+  "name": "汤加 · Letio Tonga",
+  "line": "",
+  "tz": "Pacific/Tongatapu",
+  "lat": -21.14,
+  "lng": -175.2,
+  "url": "https://stream.zeno.fm/wnd22q3485quv",
+  "mean": -33.8,
+  "fm": 87.8,
+  "from": {
+   "zh": "汤加",
+   "en": "Tonga",
+   "ja": "トンガ"
+  }
+ },
+ {
+  "id": "matariki",
+  "kind": "radio",
+  "name": "拉罗汤加 · Matariki FM",
+  "line": "Matariki，昴星团",
+  "tz": "Pacific/Rarotonga",
+  "lat": -21.21,
+  "lng": -159.78,
+  "url": "https://matarikifm.streamguys1.com/live",
+  "mean": -16.5,
+  "fm": 88.7,
+  "from": {
+   "zh": "拉罗汤加",
+   "en": "Rarotonga",
+   "ja": "ラロトンガ島"
+  }
+ },
+ {
+  "id": "kbrw",
+  "kind": "radio",
+  "name": "乌特恰维克 · KBRW",
+  "line": "美国最北的镇",
+  "tz": "America/Anchorage",
+  "lat": 71.29,
+  "lng": -156.79,
+  "url": "http://tektite.streamguys1.com:5340/live",
+  "mean": -18.7,
+  "fm": 88.8,
+  "from": {
+   "zh": "美国最北的镇",
+   "en": "the northernmost town in America",
+   "ja": "アメリカ最北の町"
+  }
+ },
+ {
+  "id": "tiare",
+  "kind": "radio",
+  "name": "帕皮提 · Tiare FM",
+  "line": "Tiare，大溪地栀子",
+  "tz": "Pacific/Tahiti",
+  "lat": -17.53,
+  "lng": -149.57,
+  "url": "https://live.tiarefm.pf:8443/tiarefm",
+  "mean": -19.5,
+  "fm": 89.2,
+  "from": {
+   "zh": "塔希提",
+   "en": "Tahiti",
+   "ja": "タヒチ"
+  }
+ },
+ {
+  "id": "orca_andrews_bay",
+  "kind": "sea",
+  "name": "安德鲁斯湾 · 海底",
+  "line": "等虎鲸的麦",
+  "tz": "America/Los_Angeles",
+  "lat": 48.55,
+  "lng": -123.17,
+  "url": "https://audio-orcasound-net.s3.amazonaws.com/rpi_andrews_bay/hls/1798272023/live.m3u8",
+  "orca": "https://audio-orcasound-net.s3.amazonaws.com/rpi_andrews_bay",
+  "mean": -49.4,
+  "fm": 90.7,
+  "from": {
+   "zh": "安德鲁斯湾的海底",
+   "en": "the bottom of Andrews Bay",
+   "ja": "アンドリュース湾の海の底"
+  }
+ },
+ {
+  "id": "orca_north_sjc",
+  "kind": "sea",
+  "name": "圣胡安海峡 · 海底",
+  "line": "等虎鲸的麦",
+  "tz": "America/Los_Angeles",
+  "lat": 48.59,
+  "lng": -123.06,
+  "url": "https://audio-orcasound-net.s3.amazonaws.com/rpi_north_sjc/hls/1798272018/live.m3u8",
+  "orca": "https://audio-orcasound-net.s3.amazonaws.com/rpi_north_sjc",
+  "mean": -50.6,
+  "fm": 90.8,
+  "from": {
+   "zh": "圣胡安海峡的海底",
+   "en": "under San Juan Channel",
+   "ja": "サンフアン海峡の海の底"
+  }
+ },
+ {
+  "id": "orca_port_townsend",
+  "kind": "sea",
+  "name": "汤森港 · 海底",
+  "line": "等虎鲸的麦",
+  "tz": "America/Los_Angeles",
+  "lat": 48.14,
+  "lng": -122.76,
+  "url": "https://audio-orcasound-net.s3.amazonaws.com/rpi_port_townsend/hls/1798272019/live.m3u8",
+  "orca": "https://audio-orcasound-net.s3.amazonaws.com/rpi_port_townsend",
+  "mean": -27.5,
+  "fm": 90.9,
+  "from": {
+   "zh": "汤森港的海底",
+   "en": "under Port Townsend",
+   "ja": "ポートタウンゼントの海の底"
+  }
+ },
+ {
+  "id": "orca_bush_point",
+  "kind": "sea",
+  "name": "布什角 · 海底",
+  "line": "等虎鲸的麦",
+  "tz": "America/Los_Angeles",
+  "lat": 48.03,
+  "lng": -122.6,
+  "url": "https://audio-orcasound-net.s3.amazonaws.com/rpi_bush_point/hls/1798272017/live.m3u8",
+  "orca": "https://audio-orcasound-net.s3.amazonaws.com/rpi_bush_point",
+  "mean": -57.0,
+  "fm": 91.0,
+  "from": {
+   "zh": "布什角的海底",
+   "en": "under Bush Point",
+   "ja": "ブッシュポイントの海の底"
+  }
+ },
+ {
+  "id": "orca_point_robinson",
+  "kind": "sea",
+  "name": "罗宾逊角 · 海底",
+  "line": "等虎鲸的麦，岸上有座灯塔",
+  "tz": "America/Los_Angeles",
+  "lat": 47.39,
+  "lng": -122.37,
+  "url": "https://audio-orcasound-net.s3.amazonaws.com/rpi_point_robinson/hls/1798617618/live.m3u8",
+  "orca": "https://audio-orcasound-net.s3.amazonaws.com/rpi_point_robinson",
+  "mean": -54.7,
+  "fm": 91.1,
+  "from": {
+   "zh": "罗宾逊角的海底",
+   "en": "under Point Robinson",
+   "ja": "ポイントロビンソンの海の底"
+  }
+ },
+ {
+  "id": "orca_sunset_bay",
+  "kind": "sea",
+  "name": "日落湾 · 海底",
+  "line": "等虎鲸的麦，船很多",
+  "tz": "America/Los_Angeles",
+  "lat": 47.86,
+  "lng": -122.33,
+  "url": "https://audio-orcasound-net.s3.amazonaws.com/rpi_sunset_bay/hls/1798272013/live.m3u8",
+  "orca": "https://audio-orcasound-net.s3.amazonaws.com/rpi_sunset_bay",
+  "mean": -15.3,
+  "fm": 91.2,
+  "from": {
+   "zh": "日落湾的海底",
+   "en": "under Sunset Bay",
+   "ja": "サンセット湾の海の底"
+  }
+ },
+ {
+  "id": "jasper_ridge_birdcast",
+  "kind": "mic",
+  "name": "碧玉岭 · 听鸟",
+  "line": "斯坦福后山",
+  "tz": "America/Los_Angeles",
+  "lat": 37.4,
+  "lng": -122.24,
+  "url": "https://locus.creacast.com:9443/jasper_ridge_birdcast.mp3",
+  "mean": -52.1,
+  "fm": 91.3,
+  "from": {
+   "zh": "碧玉岭",
+   "en": "Jasper Ridge",
+   "ja": "ジャスパーリッジ"
+  }
+ },
+ {
+  "id": "habana",
+  "kind": "radio",
+  "name": "哈瓦那 · 起义电台",
+  "line": "",
+  "tz": "America/Havana",
+  "lat": 23.13,
+  "lng": -82.38,
+  "url": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F",
+  "mean": -18.9,
+  "fm": 93.1,
+  "from": {
+   "zh": "哈瓦那",
+   "en": "Havana",
+   "ja": "ハバナ"
+  }
+ },
+ {
+  "id": "greensboro_north_carolina",
+  "kind": "mic",
+  "name": "格林斯伯勒 · 屋外",
+  "line": "文件名就叫 outside",
+  "tz": "America/New_York",
+  "lat": 36.0,
+  "lng": -79.94,
+  "url": "http://stream.borris.me:8888/outside",
+  "mean": -36.8,
+  "fm": 93.2,
+  "from": {
+   "zh": "格林斯伯勒的屋外",
+   "en": "outside a house in Greensboro",
+   "ja": "グリーンズボロの家の外"
+  }
+ },
+ {
+  "id": "lancaster_ck_flor",
+  "kind": "mic",
+  "name": "兰开斯特",
+  "line": "宾夕法尼亚的乡下",
+  "tz": "America/New_York",
+  "lat": 40.04,
+  "lng": -76.31,
+  "url": "https://locus.creacast.com:9443/lancaster_ck-flor.mp3",
+  "mean": -24.1,
+  "fm": 93.4,
+  "from": {
+   "zh": "兰开斯特",
+   "en": "Lancaster",
+   "ja": "ランカスター"
+  }
+ },
+ {
+  "id": "wave_farm_pond",
+  "kind": "mic",
+  "name": "卡茨基尔 · 池塘",
+  "line": "纽约州乡下一个池塘，夜里很静",
+  "tz": "America/New_York",
+  "lat": 42.32,
+  "lng": -74.08,
+  "url": "https://audio.wavefarm.org/pondstation.mp3",
+  "mean": -56.9,
+  "fm": 93.5,
+  "from": {
+   "zh": "纽约州乡下的池塘",
+   "en": "a pond in upstate New York",
+   "ja": "ニューヨーク州の池"
+  }
+ },
+ {
+  "id": "iquitos",
+  "kind": "radio",
+  "name": "伊基托斯 · Fantasía",
+  "line": "不通公路的城，进出靠河和飞机",
+  "tz": "America/Lima",
+  "lat": -3.75,
+  "lng": -73.25,
+  "url": "https://sp.oyotunstream.com:10943/stream?icy=http",
+  "mean": -11.8,
+  "fm": 93.6,
+  "from": {
+   "zh": "伊基托斯",
+   "en": "Iquitos",
+   "ja": "イキトス"
+  }
+ },
+ {
+  "id": "coyhaique",
+  "kind": "radio",
+  "name": "科伊艾克 · Barroso",
+  "line": "智利巴塔哥尼亚",
+  "tz": "America/Punta_Arenas",
+  "lat": -45.57,
+  "lng": -72.07,
+  "url": "https://stream.zeno.fm/7ez3f7m271zuv",
+  "mean": -17.3,
+  "fm": 93.7,
+  "from": {
+   "zh": "巴塔哥尼亚",
+   "en": "Patagonia",
+   "ja": "パタゴニア"
+  }
+ },
+ {
+  "id": "cusco",
+  "kind": "radio",
+  "name": "库斯科 · Inti Raymi 830",
+  "line": "Inti Raymi，太阳祭",
+  "tz": "America/Lima",
+  "lat": -13.53,
+  "lng": -71.97,
+  "url": "https://streamhotsperu.purosurfm.com:8150/intiraymi",
+  "mean": -5.7,
+  "fm": 93.8,
+  "from": {
+   "zh": "库斯科",
+   "en": "Cusco",
+   "ja": "クスコ"
+  }
+ },
+ {
+  "id": "chile",
+  "kind": "radio",
+  "name": "圣地亚哥 · 另一个卡罗琳",
+  "line": "Radio Carolina，跟那条船没关系",
+  "tz": "America/Santiago",
+  "lat": -33.44,
+  "lng": -70.65,
+  "url": "http://stream.zeno.fm/sri2de2qdlivv",
+  "mean": -10.7,
+  "fm": 93.9,
+  "from": {
+   "zh": "圣地亚哥",
+   "en": "Santiago",
+   "ja": "サンティアゴ"
+  }
+ },
+ {
+  "id": "iqaluit",
+  "kind": "radio",
+  "name": "伊卡卢伊特 · CBC North",
+  "line": "努纳武特，因纽特人的地方",
+  "tz": "America/Iqaluit",
+  "lat": 63.75,
+  "lng": -68.52,
+  "url": "https://26373.live.streamtheworld.com/CFFBAM_CBC_SC",
+  "mean": -25.8,
+  "fm": 94.0,
+  "from": {
+   "zh": "伊卡卢伊特",
+   "en": "Iqaluit",
+   "ja": "イカルイト"
+  }
+ },
+ {
+  "id": "ushuaia",
+  "kind": "radio",
+  "name": "乌斯怀亚 · LRA10",
+  "line": "火地岛，再往南就是海了",
+  "tz": "America/Argentina/Ushuaia",
+  "lat": -54.8,
+  "lng": -68.3,
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad10",
+  "mean": -22.9,
+  "fm": 94.1,
+  "from": {
+   "zh": "乌斯怀亚",
+   "en": "Ushuaia",
+   "ja": "ウシュアイア"
+  }
+ },
+ {
+  "id": "bolivia",
+  "kind": "radio",
+  "name": "拉巴斯 · Gigante",
+  "line": "三千六百米高",
+  "tz": "America/La_Paz",
+  "lat": -16.5,
+  "lng": -68.13,
+  "url": "https://cloudstream2032.conectarhosting.com:7311/;",
+  "mean": -16.2,
+  "fm": 94.2,
+  "from": {
+   "zh": "拉巴斯",
+   "en": "La Paz",
+   "ja": "ラパス"
+  }
+ },
+ {
+  "id": "manaus",
+  "kind": "radio",
+  "name": "马瑙斯 · Difusora",
+  "line": "亚马孙雨林正当中的城",
+  "tz": "America/Manaus",
+  "lat": -3.12,
+  "lng": -60.02,
+  "url": "http://69.16.236.247:9300/;mp3",
+  "mean": -18.7,
+  "fm": 94.3,
+  "from": {
+   "zh": "马瑙斯",
+   "en": "Manaus",
+   "ja": "マナウス"
+  }
+ },
+ {
+  "id": "falk",
+  "kind": "radio",
+  "name": "福克兰群岛 · 530",
+  "line": "企鹅比人多",
+  "tz": "Atlantic/Stanley",
+  "lat": -51.7,
+  "lng": -57.85,
+  "url": "http://streaming.broadcastradio.com:8330/flklnd",
+  "mean": -17.9,
+  "fm": 94.5,
+  "from": {
+   "zh": "福克兰群岛",
+   "en": "the Falkland Islands",
+   "ja": "フォークランド諸島"
+  }
+ },
+ {
+  "id": "berbice",
+  "kind": "radio",
+  "name": "新阿姆斯特丹 · Rock FM",
+  "line": "圭亚那东边，伯比斯河口",
+  "tz": "America/Guyana",
+  "lat": 6.25,
+  "lng": -57.52,
+  "url": "https://s2.radio.co/s77716fe53/listen",
+  "mean": -15.4,
+  "from": {
+   "zh": "伯比斯",
+   "en": "Berbice",
+   "ja": "バービス"
+  },
+  "fm": 94.6
+ },
+ {
+  "id": "spm",
+  "kind": "radio",
+  "name": "圣皮埃尔 · 群岛台",
+  "line": "北美门口的一小块法国",
+  "tz": "America/Miquelon",
+  "lat": 46.78,
+  "lng": -56.17,
+  "url": "http://radioarchipelfm.ice.infomaniak.ch/radioarchipelfm-64.mp3",
+  "mean": -17.6,
+  "fm": 94.7,
+  "from": {
+   "zh": "圣皮埃尔岛",
+   "en": "Saint-Pierre",
+   "ja": "サンピエール島"
+  }
+ },
+ {
+  "id": "nanoq",
+  "kind": "radio",
+  "name": "格陵兰 · Nanoq FM",
+  "line": "Nanoq，北极熊",
+  "tz": "America/Nuuk",
+  "lat": 64.18,
+  "lng": -51.7,
+  "url": "http://getnanoq.retro-radio.dk/Nanoq-TX-1",
+  "mean": -21.2,
+  "fm": 94.8,
+  "from": {
+   "zh": "格陵兰",
+   "en": "Greenland",
+   "ja": "グリーンランド"
+  }
+ },
+ {
+  "id": "cabo",
+  "kind": "radio",
+  "name": "普拉亚 · 佛得角台",
+  "line": "",
+  "tz": "Atlantic/Cape_Verde",
+  "lat": 14.92,
+  "lng": -23.51,
+  "url": "https://a3.asurahosting.com:6980/radio.mp3",
+  "mean": -26.8,
+  "fm": 96.4,
+  "from": {
+   "zh": "佛得角",
+   "en": "Cape Verde",
+   "ja": "カーボベルデ"
+  }
+ },
+ {
+  "id": "ruv1",
+  "kind": "radio",
+  "name": "雷克雅未克 · Rás 1",
+  "line": "冰岛国家一台",
+  "tz": "Atlantic/Reykjavik",
+  "lat": 64.14,
+  "lng": -21.94,
+  "url": "http://netradio.ruv.is/ras1.mp3",
+  "mean": -17.3,
+  "fm": 96.5,
+  "from": {
+   "zh": "雷克雅未克",
+   "en": "Reykjavik",
+   "ja": "レイキャビク"
+  }
+ },
+ {
+  "id": "kolda",
+  "kind": "radio",
+  "name": "科尔达 · Zig FM",
+  "line": "卡萨芒斯，塞内加尔南边",
+  "tz": "Africa/Dakar",
+  "lat": 12.89,
+  "lng": -14.94,
+  "url": "https://stream.zeno.fm/akh0t25nc18uv",
+  "mean": -12.5,
+  "fm": 96.9,
+  "from": {
+   "zh": "科尔达",
+   "en": "Kolda",
+   "ja": "コルダ"
+  }
+ },
+ {
+  "id": "seydis",
+  "kind": "radio",
+  "name": "塞济斯菲厄泽 · 社区电台",
+  "line": "冰岛东边一个峡湾尽头",
+  "tz": "Atlantic/Reykjavik",
+  "lat": 65.26,
+  "lng": -14.0,
+  "url": "https://seyisfjorur-community-radio.radiocult.fm/stream",
+  "mean": -28.0,
+  "fm": 97.0,
+  "from": {
+   "zh": "塞济斯菲厄泽",
+   "en": "Seyðisfjörður",
+   "ja": "セイジスフィヨルズル"
+  }
+ },
+ {
+  "id": "mali",
+  "kind": "radio",
+  "name": "凯斯 · Kassara",
+  "line": "马里，塞内加尔河边",
+  "tz": "Africa/Bamako",
+  "lat": 14.45,
+  "lng": -11.44,
+  "url": "https://stream.zeno.fm/0ef19uaxh4duv",
+  "mean": -9.3,
+  "fm": 97.1,
+  "from": {
+   "zh": "马里",
+   "en": "Mali",
+   "ja": "マリ"
+  }
+ },
+ {
+  "id": "kvf",
+  "kind": "radio",
+  "name": "法罗群岛 · KVF",
+  "line": "五万多人的语言",
+  "tz": "Atlantic/Faroe",
+  "lat": 62.01,
+  "lng": -6.77,
+  "url": "http://netvarp.kringvarp.fo:443/uvhm",
+  "mean": -17.6,
+  "fm": 97.4,
+  "from": {
+   "zh": "法罗群岛",
+   "en": "the Faroe Islands",
+   "ja": "フェロー諸島"
+  }
+ },
+ {
+  "id": "nordlysid",
+  "kind": "radio",
+  "name": "克拉克斯维克 · 北极光台",
+  "line": "法罗第二大的镇，四五千人",
+  "tz": "Atlantic/Faroe",
+  "lat": 62.23,
+  "lng": -6.59,
+  "url": "https://liveradio.stream.fo/listen/nordlysid/web",
+  "mean": -17.8,
+  "fm": 97.5,
+  "from": {
+   "zh": "克拉克斯维克",
+   "en": "Klaksvík",
+   "ja": "クラクスヴィーク"
+  }
+ },
+ {
+  "id": "sthelena",
+  "kind": "radio",
+  "name": "圣赫勒拿 · Saint FM",
+  "line": "拿破仑最后住的岛",
+  "tz": "Atlantic/St_Helena",
+  "lat": -15.93,
+  "lng": -5.72,
+  "url": "https://orbit.citrus3.com:8306/stream",
+  "mean": -25.9,
+  "fm": 97.6,
+  "from": {
+   "zh": "圣赫勒拿岛",
+   "en": "Saint Helena",
+   "ja": "セントヘレナ島"
+  }
+ },
+ {
+  "id": "falmouth_woodlane_campus",
+  "kind": "mic",
+  "name": "法尔茅斯 · 校园",
+  "line": "英国最西南，快到海了",
+  "tz": "Europe/London",
+  "lat": 50.15,
+  "lng": -5.07,
+  "url": "https://locus.creacast.com:9443/falmouth_woodlane_campus.mp3",
+  "mean": -43.6,
+  "fm": 97.7,
+  "from": {
+   "zh": "法尔茅斯",
+   "en": "Falmouth",
+   "ja": "ファルマス"
+  }
+ },
+ {
+  "id": "morecambe_bare_village",
+  "kind": "mic",
+  "name": "莫克姆湾 · 贝尔村",
+  "line": "潮水很大的海湾边上",
+  "tz": "Europe/London",
+  "lat": 54.08,
+  "lng": -2.83,
+  "url": "https://locus.creacast.com:9443/morecambe_bare_village",
+  "mean": -37.1,
+  "fm": 97.8,
+  "from": {
+   "zh": "莫克姆湾",
+   "en": "Morecambe Bay",
+   "ja": "モーカム湾"
+  }
+ },
+ {
+  "id": "bristol_lightship",
+  "kind": "mic",
+  "name": "布里斯托 · 灯船",
+  "line": "船不走了，麦还开着",
+  "tz": "Europe/London",
+  "lat": 51.45,
+  "lng": -2.6,
+  "url": "https://locus.creacast.com:9443/bristol_lightship.mp3",
+  "mean": -50.3,
+  "fm": 97.9,
+  "from": {
+   "zh": "布里斯托的一条灯船",
+   "en": "a lightship in Bristol",
+   "ja": "ブリストルの灯台船"
+  }
+ },
+ {
+  "id": "pigeon_loft",
+  "kind": "mic",
+  "name": "约克郡 · 鸽子窝",
+  "line": "有人在自家鸽舍里放了一支麦",
+  "tz": "Europe/London",
+  "lat": 53.59,
+  "lng": -1.62,
+  "url": "https://locus.creacast.com:9443/pigeon_loft.mp3",
+  "mean": -46.0,
+  "fm": 98.0,
+  "from": {
+   "zh": "约克郡的鸽子窝",
+   "en": "a pigeon loft in Yorkshire",
+   "ja": "ヨークシャーの鳩小屋"
+  }
+ },
+ {
+  "id": "london_stave_hill",
+  "kind": "mic",
+  "name": "伦敦 · 斯塔夫山",
+  "line": "旧码头上堆出来的小山",
+  "tz": "Europe/London",
+  "lat": 51.5,
+  "lng": -0.04,
+  "url": "https://locus.creacast.com:9443/london_stave_hill.mp3",
+  "mean": -43.9,
+  "fm": 98.1,
+  "from": {
+   "zh": "伦敦的一座小山",
+   "en": "a small hill in London",
+   "ja": "ロンドンの小さな丘"
+  }
+ },
+ {
+  "id": "london_greenwich_peninsula",
+  "kind": "mic",
+  "name": "伦敦 · 格林尼治半岛",
+  "line": "本初子午线旁边一点点",
+  "tz": "Europe/London",
+  "lat": 51.5,
+  "lng": 0.02,
+  "url": "https://locus.creacast.com:9443/london_greenwich_peninsula.mp3",
+  "mean": -26.7,
+  "fm": 98.2,
+  "from": {
+   "zh": "格林尼治",
+   "en": "Greenwich",
+   "ja": "グリニッジ"
+  }
+ },
+ {
+  "id": "wicken_wicken_fen",
+  "kind": "mic",
+  "name": "威肯沼泽",
+  "line": "英国最老的一片保护区",
+  "tz": "Europe/London",
+  "lat": 52.31,
+  "lng": 0.29,
+  "url": "https://locus.creacast.com:9443/wicken_wicken_fen.mp3",
+  "mean": -29.9,
+  "fm": 98.3,
+  "from": {
+   "zh": "威肯沼泽",
+   "en": "Wicken Fen",
+   "ja": "ウィッケン湿原"
+  }
+ },
+ {
+  "id": "caroline",
+  "kind": "radio",
+  "name": "卡罗琳号 · 648",
+  "line": "1980 年沉过一回，换了条船接着播",
+  "tz": "Europe/London",
+  "lat": 51.7,
+  "lng": 0.9,
+  "url": "http://sc6.radiocaroline.net:8040/stream",
+  "mean": -14.4,
+  "fm": 98.4,
+  "from": {
+   "zh": "一条船",
+   "en": "a ship",
+   "ja": "一隻の船"
+  }
+ },
+ {
+  "id": "sibra_manoir_bruit",
+  "kind": "mic",
+  "name": "锡布拉 · 噪音庄园",
+  "line": "它真叫这个",
+  "tz": "Europe/Paris",
+  "lat": 43.04,
+  "lng": 1.92,
+  "url": "https://locus.creacast.com:9443/sibra_manoir_bruit.ogg",
+  "mean": -49.7,
+  "fm": 98.5,
+  "from": {
+   "zh": "锡布拉",
+   "en": "Sibra",
+   "ja": "シブラ"
+  }
+ },
+ {
+  "id": "wadata",
+  "kind": "radio",
+  "name": "尼亚美 · Wadata",
+  "line": "尼日尔河边",
+  "tz": "Africa/Niamey",
+  "lat": 13.51,
+  "lng": 2.11,
+  "url": "http://stream.zeno.fm/1y2c3qbgbchvv",
+  "mean": -25.9,
+  "fm": 98.6,
+  "from": {
+   "zh": "尼亚美",
+   "en": "Niamey",
+   "ja": "ニアメ"
+  }
+ },
+ {
+  "id": "emporda_aiguamolls",
+  "kind": "mic",
+  "name": "恩波达 · 湿地",
+  "line": "加泰罗尼亚，候鸟歇脚的地方",
+  "tz": "Europe/Madrid",
+  "lat": 42.22,
+  "lng": 3.09,
+  "url": "https://locus.creacast.com:9443/emporda_aiguamolls.mp3",
+  "mean": -43.3,
+  "fm": 98.7,
+  "from": {
+   "zh": "恩波达的湿地",
+   "en": "the Empordà wetlands",
+   "ja": "アンプルダーの湿地"
+  }
+ },
+ {
+  "id": "rainforest_a_sucessful_failure",
+  "kind": "mic",
+  "name": "一片雨林 · 成功的失败",
+  "line": "作者起的名字，我一个字没改",
+  "tz": "Europe/Paris",
+  "lat": 45.77,
+  "lng": 3.09,
+  "url": "http://radio.aporee.org:8000/datscha",
+  "mean": -34.1,
+  "fm": 98.8,
+  "from": {
+   "zh": "一片雨林",
+   "en": "a rainforest",
+   "ja": "ある熱帯雨林"
+  }
+ },
+ {
+  "id": "amsterdam_hydrophile_1",
+  "kind": "sea",
+  "name": "阿姆斯特丹 · 运河底下",
+  "line": "麦在水里，船从头顶过",
+  "tz": "Europe/Amsterdam",
+  "lat": 52.37,
+  "lng": 4.9,
+  "url": "https://locus.creacast.com:9443/amsterdam_hydrophile_1.mp3",
+  "mean": -46.6,
+  "fm": 98.9,
+  "from": {
+   "zh": "阿姆斯特丹的运河底",
+   "en": "under a canal in Amsterdam",
+   "ja": "アムステルダムの運河の底"
+  }
+ },
+ {
+  "id": "amsterdam_hydrophile_5",
+  "kind": "sea",
+  "name": "阿姆斯特丹 · 另一段运河底",
+  "line": "也在水里",
+  "tz": "Europe/Amsterdam",
+  "lat": 52.35,
+  "lng": 4.91,
+  "url": "https://locus.creacast.com:9443/amsterdam_hydrophile_5.mp3",
+  "mean": -35.9,
+  "fm": 99.0,
+  "from": {
+   "zh": "阿姆斯特丹的运河底",
+   "en": "under a canal in Amsterdam",
+   "ja": "アムステルダムの運河の底"
+  }
+ },
+ {
+  "id": "marseille_frioul",
+  "kind": "mic",
+  "name": "马赛 · 弗留利岛",
+  "line": "港口外头的石头岛",
+  "tz": "Europe/Paris",
+  "lat": 43.26,
+  "lng": 5.29,
+  "url": "https://locus.creacast.com:9443/marseille_frioul.mp3",
+  "mean": -54.9,
+  "fm": 99.1,
+  "from": {
+   "zh": "弗留利岛",
+   "en": "the Frioul islands",
+   "ja": "フリウル島"
+  }
+ },
+ {
+  "id": "zwolle_nature_reserve_langenholte",
+  "kind": "mic",
+  "name": "兹沃勒 · 朗恩霍尔特湿地",
+  "line": "荷兰的水和鸟",
+  "tz": "Europe/Amsterdam",
+  "lat": 52.55,
+  "lng": 6.11,
+  "url": "https://locus.creacast.com:9443/zwolle_nature_reserve_langenholte.mp3",
+  "mean": -33.0,
+  "fm": 99.2,
+  "from": {
+   "zh": "兹沃勒的湿地",
+   "en": "the wetlands near Zwolle",
+   "ja": "ズウォレの湿地"
+  }
+ },
+ {
+  "id": "bern_holli_der_hof",
+  "kind": "mic",
+  "name": "伯尔尼 · 院子",
+  "line": "瑞士的一个院子",
+  "tz": "Europe/Zurich",
+  "lat": 46.95,
+  "lng": 7.42,
+  "url": "https://locus.creacast.com:9443/bern_holli_der_hof.ogg",
+  "mean": -44.1,
+  "fm": 99.3,
+  "from": {
+   "zh": "伯尔尼的院子",
+   "en": "a courtyard in Bern",
+   "ja": "ベルンの中庭"
+  }
+ },
+ {
+  "id": "zurich_community_echo",
+  "kind": "mic",
+  "name": "苏黎世 · 邻居们",
+  "line": "",
+  "tz": "Europe/Zurich",
+  "lat": 47.38,
+  "lng": 8.54,
+  "url": "https://locus.creacast.com:9443/zurich_community_echo.ogg",
+  "mean": -40.2,
+  "fm": 99.4,
+  "from": {
+   "zh": "苏黎世",
+   "en": "Zurich",
+   "ja": "チューリッヒ"
+  }
+ },
+ {
+  "id": "singen_stratozero",
+  "kind": "mic",
+  "name": "辛根",
+  "line": "德国南边的小城",
+  "tz": "Europe/Berlin",
+  "lat": 47.76,
+  "lng": 8.88,
+  "url": "https://locus.creacast.com:9443/singen_stratozero.mp3",
+  "mean": -48.2,
+  "fm": 99.5,
+  "from": {
+   "zh": "辛根",
+   "en": "Singen",
+   "ja": "ジンゲン"
+  }
+ },
+ {
+  "id": "ortler_end_der_welt_ferner",
+  "kind": "mic",
+  "name": "奥特勒山 · 世界尽头冰川",
+  "line": "冰川就叫这个名字",
+  "tz": "Europe/Rome",
+  "lat": 46.51,
+  "lng": 10.56,
+  "url": "https://locus.creacast.com:9443/ortler_end_der_welt_ferner.mp3",
+  "mean": -25.3,
+  "fm": 99.6,
+  "from": {
+   "zh": "世界尽头冰川",
+   "en": "the End of the World Glacier",
+   "ja": "世界の果て氷河"
+  }
+ },
+ {
+  "id": "manara",
+  "kind": "radio",
+  "name": "恩贾梅纳 · Manara FM",
+  "line": "Manara，阿拉伯语的灯塔",
+  "tz": "Africa/Ndjamena",
+  "lat": 12.11,
+  "lng": 15.04,
+  "url": "https://listen.radioking.com/radio/716657/stream/782342",
+  "mean": -21.5,
+  "fm": 99.7,
+  "from": {
+   "zh": "恩贾梅纳",
+   "en": "N'Djamena",
+   "ja": "ンジャメナ"
+  }
+ },
+ {
+  "id": "liberec_v_rokli_liberec",
+  "kind": "mic",
+  "name": "利贝雷茨 · 山沟里",
+  "line": "",
+  "tz": "Europe/Prague",
+  "lat": 50.81,
+  "lng": 15.07,
+  "url": "https://locus.creacast.com:9443/liberec_v_rokli_liberec.mp3",
+  "mean": -11.0,
+  "fm": 99.8,
+  "from": {
+   "zh": "利贝雷茨的山沟",
+   "en": "a ravine in Liberec",
+   "ja": "リベレツの谷"
+  }
+ },
+ {
+  "id": "flucc_wien",
+  "kind": "mic",
+  "name": "维也纳 · 普拉特广场",
+  "line": "摩天轮就在旁边",
+  "tz": "Europe/Vienna",
+  "lat": 48.22,
+  "lng": 16.39,
+  "url": "https://locus.creacast.com:9443/flucc_wien.mp3",
+  "mean": -16.8,
+  "fm": 99.9,
+  "from": {
+   "zh": "维也纳",
+   "en": "Vienna",
+   "ja": "ウィーン"
+  }
+ },
+ {
+  "id": "brno_luzanky",
+  "kind": "mic",
+  "name": "布尔诺 · 卢让基公园",
+  "line": "捷克最老的公园",
+  "tz": "Europe/Prague",
+  "lat": 49.2,
+  "lng": 16.61,
+  "url": "https://locus.creacast.com:9443/brno_luzanky.mp3",
+  "mean": -31.0,
+  "fm": 100.0,
+  "from": {
+   "zh": "布尔诺的公园",
+   "en": "a park in Brno",
+   "ja": "ブルノの公園"
+  }
+ },
+ {
+  "id": "kosmos",
+  "kind": "radio",
+  "name": "温得和克 · Kosmos 94.1",
+  "line": "纳米比亚的社区台",
+  "tz": "Africa/Windhoek",
+  "lat": -22.57,
+  "lng": 17.08,
+  "url": "https://edge.iono.fm/xice/88_high.mp3",
+  "mean": -19.7,
+  "fm": 100.1,
+  "from": {
+   "zh": "温得和克",
+   "en": "Windhoek",
+   "ja": "ウィントフック"
+  }
+ },
+ {
+  "id": "slawica_puszcza_zielonka",
+  "kind": "mic",
+  "name": "绿森林",
+  "line": "波兰，真叫绿森林",
+  "tz": "Europe/Warsaw",
+  "lat": 52.62,
+  "lng": 17.14,
+  "url": "https://signal.heterodyne.eu/mic320",
+  "mean": -40.0,
+  "fm": 100.2,
+  "from": {
+   "zh": "绿森林",
+   "en": "the Green Forest, Poland",
+   "ja": "ポーランドの緑の森"
+  }
+ },
+ {
+  "id": "krakow_nowy_prokocim",
+  "kind": "mic",
+  "name": "克拉科夫 · 窗外",
+  "line": "谁家的窗台",
+  "tz": "Europe/Warsaw",
+  "lat": 50.02,
+  "lng": 20.01,
+  "url": "http://kazpar.pl:8888/outside_krakow",
+  "mean": -18.1,
+  "fm": 100.3,
+  "from": {
+   "zh": "克拉科夫的窗外",
+   "en": "a window in Kraków",
+   "ja": "クラクフの窓の外"
+  }
+ },
+ {
+  "id": "zalubice_nowe_summer_house",
+  "kind": "mic",
+  "name": "扎武比采 · 夏屋",
+  "line": "冬天没人住的那种房子",
+  "tz": "Europe/Warsaw",
+  "lat": 52.47,
+  "lng": 21.16,
+  "url": "https://locus.creacast.com:9443/zalubice_nowe_summer_house.mp3",
+  "mean": -36.5,
+  "fm": 100.4,
+  "from": {
+   "zh": "扎武比采的夏屋",
+   "en": "a summer house in Załubice",
+   "ja": "ザウビツェの夏の家"
+  }
+ },
+ {
+  "id": "chania_stream",
+  "kind": "mic",
+  "name": "干尼亚 · 溪边",
+  "line": "克里特岛",
+  "tz": "Europe/Athens",
+  "lat": 35.53,
+  "lng": 24.06,
+  "url": "https://locus.creacast.com:9443/chania_stream.mp3",
+  "mean": -25.0,
+  "fm": 100.5,
+  "from": {
+   "zh": "干尼亚的溪边",
+   "en": "a stream in Chania",
+   "ja": "ハニアの小川"
+  }
+ },
+ {
+  "id": "sapmi",
+  "kind": "radio",
+  "name": "卡拉绍克 · NRK 萨米台",
+  "line": "说萨米语",
+  "tz": "Europe/Oslo",
+  "lat": 69.47,
+  "lng": 25.51,
+  "url": "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sapmi_mp3_h",
+  "mean": -18.4,
+  "fm": 100.6,
+  "from": {
+   "zh": "萨米人的地方",
+   "en": "Sápmi",
+   "ja": "サーミの地"
+  }
+ },
+ {
+  "id": "chikuni",
+  "kind": "radio",
+  "name": "奇库尼 · 社区台",
+  "line": "赞比亚南方省乡下的社区台",
+  "tz": "Africa/Lusaka",
+  "lat": -16.18,
+  "lng": 27.48,
+  "url": "https://chikunir.radioca.st/live",
+  "mean": -14.0,
+  "fm": 100.7,
+  "from": {
+   "zh": "赞比亚的奇库尼",
+   "en": "Chikuni, Zambia",
+   "ja": "ザンビアのチクニ"
+  }
+ },
+ {
+  "id": "beira",
+  "kind": "radio",
+  "name": "贝拉 · 城市台",
+  "line": "莫桑比克中部的海港",
+  "tz": "Africa/Maputo",
+  "lat": -19.84,
+  "lng": 34.84,
+  "url": "https://node.stream-africa.com:8443/RadioCidadeBeira",
+  "mean": -30.3,
+  "fm": 100.8,
+  "from": {
+   "zh": "贝拉",
+   "en": "Beira",
+   "ja": "ベイラ"
+  }
+ },
+ {
+  "id": "yoneco",
+  "kind": "radio",
+  "name": "松巴 · YONECO FM",
+  "line": "一家青年组织自己办的台",
+  "tz": "Africa/Blantyre",
+  "lat": -15.39,
+  "lng": 35.32,
+  "url": "https://s7.myradiostream.com:60218/;;",
+  "mean": -13.1,
+  "fm": 100.9,
+  "from": {
+   "zh": "松巴",
+   "en": "Zomba",
+   "ja": "ゾンバ"
+  }
+ },
+ {
+  "id": "sheger",
+  "kind": "radio",
+  "name": "亚的斯亚贝巴 · Sheger",
+  "line": "",
+  "tz": "Africa/Addis_Ababa",
+  "lat": 9.02,
+  "lng": 38.76,
+  "url": "https://stream.zenolive.com/y91n1vtbaw5tv",
+  "mean": -16.0,
+  "fm": 101.0,
+  "from": {
+   "zh": "亚的斯亚贝巴",
+   "en": "Addis Ababa",
+   "ja": "アディスアベバ"
+  }
+ },
+ {
+  "id": "armenia",
+  "kind": "radio",
+  "name": "埃里温 · 公共台",
+  "line": "",
+  "tz": "Asia/Yerevan",
+  "lat": 40.18,
+  "lng": 44.51,
+  "url": "https://eu1.stream4cast.com/proxy/publicra/stream",
+  "mean": -15.8,
+  "fm": 101.1,
+  "from": {
+   "zh": "埃里温",
+   "en": "Yerevan",
+   "ja": "エレバン"
+  }
+ },
+ {
+  "id": "domoni",
+  "kind": "radio",
+  "name": "多莫尼 · 镇上的台",
+  "line": "科摩罗，昂儒昂岛上的小镇",
+  "tz": "Indian/Comoro",
+  "lat": -12.26,
+  "lng": 44.53,
+  "url": "http://www.domoni-inter.org:8000/live",
+  "mean": -10.2,
+  "fm": 101.2,
+  "from": {
+   "zh": "昂儒昂岛",
+   "en": "Anjouan",
+   "ja": "アンジュアン島"
+  }
+ },
+ {
+  "id": "georgia",
+  "kind": "radio",
+  "name": "第比利斯 · 我们的",
+  "line": "只放民歌",
+  "tz": "Asia/Tbilisi",
+  "lat": 41.74,
+  "lng": 44.77,
+  "url": "https://radio.cdn.xsg.ge/cld9-1050/chveneburi/index.m3u8",
+  "mean": -13.7,
+  "fm": 101.3,
+  "from": {
+   "zh": "第比利斯",
+   "en": "Tbilisi",
+   "ja": "トビリシ"
+  }
+ },
+ {
+  "id": "aden",
+  "kind": "radio",
+  "name": "亚丁 · 这里是亚丁",
+  "line": "台名就叫「这里是亚丁」",
+  "tz": "Asia/Aden",
+  "lat": 12.79,
+  "lng": 45.03,
+  "url": "https://c30.radioboss.fm:18267/stream",
+  "mean": -17.3,
+  "fm": 101.4,
+  "from": {
+   "zh": "亚丁",
+   "en": "Aden",
+   "ja": "アデン"
+  }
+ },
+ {
+  "id": "vazo",
+  "kind": "radio",
+  "name": "塔那那利佛 · Vazo Gasy",
+  "line": "Vazo gasy，马达加斯加的歌",
+  "tz": "Indian/Antananarivo",
+  "lat": -18.88,
+  "lng": 47.51,
+  "url": "https://stream.radiovazogasy.com/stream?1.mp3",
+  "mean": -16.1,
+  "fm": 101.5,
+  "from": {
+   "zh": "马达加斯加",
+   "en": "Madagascar",
+   "ja": "マダガスカル"
+  }
+ },
+ {
+  "id": "seychelles",
+  "kind": "radio",
+  "name": "塞舌尔 · Radyo Sesel",
+  "line": "",
+  "tz": "Indian/Mahe",
+  "lat": -4.62,
+  "lng": 55.45,
+  "url": "https://streaming.fabrik.fm/radyo-sesel/echocast/audio/index.m3u8",
+  "mean": -30.4,
+  "fm": 101.6,
+  "from": {
+   "zh": "塞舌尔",
+   "en": "Seychelles",
+   "ja": "セーシェル"
+  }
+ },
+ {
+  "id": "muscat",
+  "kind": "radio",
+  "name": "马斯喀特 · Muscat FM",
+  "line": "阿曼",
+  "tz": "Asia/Muscat",
+  "lat": 23.59,
+  "lng": 58.41,
+  "url": "https://stream.aiir.com/r9fyk1khuywtv",
+  "mean": -27.8,
+  "fm": 101.7,
+  "from": {
+   "zh": "马斯喀特",
+   "en": "Muscat",
+   "ja": "マスカット"
+  }
+ },
+ {
+  "id": "maldives",
+  "kind": "radio",
+  "name": "马累 · 迪维希",
+  "line": "",
+  "tz": "Indian/Maldives",
+  "lat": 4.17,
+  "lng": 73.51,
+  "url": "https://radio.psm.mv/fmair",
+  "mean": -25.2,
+  "fm": 101.9,
+  "from": {
+   "zh": "马尔代夫",
+   "en": "the Maldives",
+   "ja": "モルディブ"
+  }
+ },
+ {
+  "id": "kyrgyz",
+  "kind": "radio",
+  "name": "比什凯克 · Обондору",
+  "line": "旋律，吉尔吉斯语",
+  "tz": "Asia/Bishkek",
+  "lat": 42.87,
+  "lng": 74.59,
+  "url": "https://cdn.radioplayer.kg:8443/obondoru64",
+  "mean": -8.7,
+  "fm": 102.0,
+  "from": {
+   "zh": "比什凯克",
+   "en": "Bishkek",
+   "ja": "ビシュケク"
+  }
+ },
+ {
+  "id": "stream_083",
+  "kind": "mic",
+  "name": "喀拉拉 · 083",
+  "line": "印度最南边的绿地方",
+  "tz": "Asia/Kolkata",
+  "lat": 10.12,
+  "lng": 76.39,
+  "url": "https://locus.creacast.com:9443/stream_083.mp3",
+  "mean": -32.5,
+  "fm": 102.1,
+  "from": {
+   "zh": "喀拉拉",
+   "en": "Kerala",
+   "ja": "ケララ"
+  }
+ },
+ {
+  "id": "nepal",
+  "kind": "radio",
+  "name": "加德满都 · 尼泊尔台",
+  "line": "",
+  "tz": "Asia/Kathmandu",
+  "lat": 27.7,
+  "lng": 85.32,
+  "url": "https://stream1.radionepal.gov.np/live/",
+  "mean": -10.3,
+  "fm": 102.6,
+  "from": {
+   "zh": "加德满都",
+   "en": "Kathmandu",
+   "ja": "カトマンズ"
+  }
+ },
+ {
+  "id": "bhutan",
+  "kind": "radio",
+  "name": "廷布 · 不丹台",
+  "line": "",
+  "tz": "Asia/Thimphu",
+  "lat": 27.47,
+  "lng": 89.64,
+  "url": "https://radio.bbs.bt/dz-ch",
+  "mean": -20.9,
+  "fm": 102.9,
+  "from": {
+   "zh": "不丹",
+   "en": "Bhutan",
+   "ja": "ブータン"
+  }
+ },
+ {
+  "id": "lao",
+  "kind": "radio",
+  "name": "万象 · 103.7",
+  "line": "",
+  "tz": "Asia/Vientiane",
+  "lat": 17.97,
+  "lng": 102.6,
+  "url": "https://radio.lnr.org.la/fm103",
+  "mean": -17.9,
+  "fm": 103.6,
+  "from": {
+   "zh": "万象",
+   "en": "Vientiane",
+   "ja": "ビエンチャン"
+  }
+ },
+ {
+  "id": "mnb",
+  "kind": "radio",
+  "name": "乌兰巴托 · 蒙古一台",
+  "line": "",
+  "tz": "Asia/Ulaanbaatar",
+  "lat": 47.92,
+  "lng": 106.92,
+  "url": "https://live.mnb.mn/hls/radio1.stream.m3u8",
+  "mean": -25.3,
+  "fm": 103.8,
+  "from": {
+   "zh": "乌兰巴托",
+   "en": "Ulaanbaatar",
+   "ja": "ウランバートル"
+  }
+ },
+ {
+  "id": "grass",
+  "kind": "radio",
+  "name": "呼和浩特 · 草原之声",
+  "line": "蒙古语",
+  "tz": "Asia/Shanghai",
+  "lat": 40.84,
+  "lng": 111.75,
+  "url": "https://lhttp-hw.qtfm.cn/live/20973/64k.mp3",
+  "mean": -26.5,
+  "fm": 104.1,
+  "from": {
+   "zh": "呼和浩特",
+   "en": "Hohhot",
+   "ja": "フフホト"
+  }
+ },
+ {
+  "id": "margaret",
+  "kind": "radio",
+  "name": "玛格丽特河 · 镇上的台",
+  "line": "澳洲西南角",
+  "tz": "Australia/Perth",
+  "lat": -33.95,
+  "lng": 115.07,
+  "url": "https://28803.live.streamtheworld.com/RADIO_MARGARET_RIVERAAC.aac",
+  "mean": -16.5,
+  "fm": 104.3,
+  "from": {
+   "zh": "玛格丽特河",
+   "en": "Margaret River",
+   "ja": "マーガレットリバー"
+  }
+ },
+ {
+  "id": "sumbawa",
+  "kind": "radio",
+  "name": "松巴哇 · Insania FM",
+  "line": "龙目岛东边那个岛",
+  "tz": "Asia/Makassar",
+  "lat": -8.49,
+  "lng": 117.42,
+  "url": "https://stream-sg1.galuhmedia.co.id/listen/insaniasumbawa/1011sumbawa",
+  "mean": -24.8,
+  "fm": 104.4,
+  "from": {
+   "zh": "松巴哇岛",
+   "en": "Sumbawa",
+   "ja": "スンバワ島"
+  }
+ },
+ {
+  "id": "roxas",
+  "kind": "radio",
+  "name": "罗哈斯 · 巴拉望",
+  "line": "巴拉望北边的小镇",
+  "tz": "Asia/Manila",
+  "lat": 10.32,
+  "lng": 119.34,
+  "url": "https://cd.radyonatinfm.com:8020/roxaspalawan",
+  "mean": -13.4,
+  "fm": 104.5,
+  "from": {
+   "zh": "巴拉望",
+   "en": "Palawan",
+   "ja": "パラワン"
+  }
+ },
+ {
+  "id": "jeju_georo",
+  "kind": "mic",
+  "name": "济州岛 · 巷子",
+  "line": "岛上的一条街",
+  "tz": "Asia/Seoul",
+  "lat": 33.51,
+  "lng": 126.56,
+  "url": "https://locus.creacast.com:9443/jeju_georo.mp3",
+  "mean": -9.6,
+  "fm": 105.0,
+  "from": {
+   "zh": "济州岛",
+   "en": "Jeju Island",
+   "ja": "済州島"
+  }
+ },
+ {
+  "id": "sakha",
+  "kind": "radio",
+  "name": "雅库茨克 · Sakha FM",
+  "line": "世界上最冷的大城",
+  "tz": "Asia/Yakutsk",
+  "lat": 62.03,
+  "lng": 129.73,
+  "url": "https://icecast-saha.cdnvideo.ru/saha",
+  "mean": -18.2,
+  "fm": 105.1,
+  "from": {
+   "zh": "雅库茨克",
+   "en": "Yakutsk",
+   "ja": "ヤクーツク"
+  }
+ },
+ {
+  "id": "larrakia",
+  "kind": "radio",
+  "name": "达尔文 · 第一民族台",
+  "line": "拉腊基亚人的地方",
+  "tz": "Australia/Darwin",
+  "lat": -12.46,
+  "lng": 130.84,
+  "url": "http://stream.radiolarrakia.org:8000/radiolarrakia",
+  "mean": -19.7,
+  "fm": 105.2,
+  "from": {
+   "zh": "达尔文",
+   "en": "Darwin",
+   "ja": "ダーウィン"
+  }
+ },
+ {
+  "id": "caama",
+  "kind": "radio",
+  "name": "爱丽斯泉 · CAAMA",
+  "line": "原住民自己办的台，澳洲正当中",
+  "tz": "Australia/Darwin",
+  "lat": -23.7,
+  "lng": 133.88,
+  "url": "https://streamer.radio.co/sa67d9a81d/listen",
+  "mean": -25.2,
+  "fm": 105.4,
+  "from": {
+   "zh": "爱丽斯泉",
+   "en": "Alice Springs",
+   "ja": "アリススプリングス"
+  }
+ },
+ {
+  "id": "nagano_otanomo",
+  "kind": "mic",
+  "name": "长野 · 大沼",
+  "line": "雪山上的一片水",
+  "tz": "Asia/Tokyo",
+  "lat": 36.71,
+  "lng": 138.5,
+  "url": "http://mp3s.nc.u-tokyo.ac.jp/OTANOMO_CyberForest.mp3",
+  "mean": -51.6,
+  "fm": 105.6,
+  "from": {
+   "zh": "长野的山里",
+   "en": "the mountains of Nagano",
+   "ja": "長野の山"
+  }
+ },
+ {
+  "id": "chichibu_tetto",
+  "kind": "mic",
+  "name": "秩父 · 山里",
+  "line": "东京大学放在林子里的麦",
+  "tz": "Asia/Tokyo",
+  "lat": 35.94,
+  "lng": 138.81,
+  "url": "http://mp3s.nc.u-tokyo.ac.jp/NTETTO_CyberForest.mp3",
+  "mean": -48.1,
+  "fm": 105.7,
+  "from": {
+   "zh": "秩父的山里",
+   "en": "the mountains of Chichibu",
+   "ja": "秩父の山"
+  }
+ },
+ {
+  "id": "yamanashi_yamanakako",
+  "kind": "mic",
+  "name": "山中湖 · 富士山脚",
+  "line": "林子和湖",
+  "tz": "Asia/Tokyo",
+  "lat": 35.41,
+  "lng": 138.86,
+  "url": "http://mp3s.nc.u-tokyo.ac.jp/Fuji_CyberForest.mp3",
+  "mean": -47.9,
+  "fm": 105.8,
+  "from": {
+   "zh": "富士山脚",
+   "en": "the foot of Mount Fuji",
+   "ja": "富士山のふもと"
+  }
+ },
+ {
+  "id": "otsuchi_otohama",
+  "kind": "mic",
+  "name": "大槌 · 海边",
+  "line": "日本东北的一个小海湾",
+  "tz": "Asia/Tokyo",
+  "lat": 39.35,
+  "lng": 141.94,
+  "url": "http://mp3s.nc.u-tokyo.ac.jp/OTSUCHI_CyberForest.mp3",
+  "mean": -51.7,
+  "fm": 105.9,
+  "from": {
+   "zh": "大槌的海边",
+   "en": "the shore of Otsuchi",
+   "ja": "大槌の海辺"
+  }
+ },
+ {
+  "id": "hokkaido_maeyama",
+  "kind": "mic",
+  "name": "北海道 · 前山",
+  "line": "很静，静也是声音",
+  "tz": "Asia/Tokyo",
+  "lat": 43.3,
+  "lng": 142.6,
+  "url": "http://mp3s.nc.u-tokyo.ac.jp/Maeyama_CyberForest.mp3",
+  "mean": -59.0,
+  "fm": 106.0,
+  "from": {
+   "zh": "北海道的森林",
+   "en": "a forest in Hokkaido",
+   "ja": "北海道の森"
+  }
+ },
+ {
+  "id": "tyga",
+  "kind": "radio",
+  "name": "新诺福克 · TYGA FM",
+  "line": "塔斯马尼亚的小镇社区台",
+  "tz": "Australia/Hobart",
+  "lat": -42.78,
+  "lng": 147.06,
+  "url": "https://radio12.shoutcast.net.au:2020/stream/8012",
+  "mean": -20.7,
+  "fm": 106.1,
+  "from": {
+   "zh": "塔斯马尼亚",
+   "en": "Tasmania",
+   "ja": "タスマニア"
+  }
+ },
+ {
+  "id": "yumi",
+  "kind": "radio",
+  "name": "莫尔兹比港 · Yumi FM",
+  "line": "Yumi，皮钦语的\"我们\"",
+  "tz": "Pacific/Port_Moresby",
+  "lat": -9.46,
+  "lng": 147.19,
+  "url": "https://stream.rcs.revma.com/n5vb288kmbpwv",
+  "mean": -21.3,
+  "fm": 106.2,
+  "from": {
+   "zh": "巴布亚新几内亚",
+   "en": "Papua New Guinea",
+   "ja": "パプアニューギニア"
+  }
+ },
+ {
+  "id": "rrb",
+  "kind": "radio",
+  "name": "努美阿 · 蓝色节奏",
+  "line": "新喀里多尼亚",
+  "tz": "Pacific/Noumea",
+  "lat": -22.27,
+  "lng": 166.45,
+  "url": "https://webradio.lagoon.nc/rrb",
+  "mean": -14.0,
+  "fm": 107.2,
+  "from": {
+   "zh": "新喀里多尼亚",
+   "en": "New Caledonia",
+   "ja": "ニューカレドニア"
+  }
+ },
+ {
+  "id": "south",
+  "kind": "radio",
+  "name": "南极洲",
+  "line": "",
+  "tz": "Antarctica/McMurdo",
+  "lat": -77.85,
+  "lng": 166.67,
+  "url": "https://stream.zeno.fm/y513614qvzzuv",
+  "mean": -14.0,
+  "fm": 107.3,
+  "from": {
+   "zh": "南极洲",
+   "en": "Antarctica",
+   "ja": "南極"
+  }
+ },
+ {
+  "id": "vanuatu",
+  "kind": "radio",
+  "name": "维拉港 · Paradise FM",
+  "line": "瓦努阿图",
+  "tz": "Pacific/Efate",
+  "lat": -17.74,
+  "lng": 168.32,
+  "url": "https://radio.vbtc.vu/paradisefm",
+  "mean": -16.9,
+  "fm": 107.4,
+  "from": {
+   "zh": "瓦努阿图",
+   "en": "Vanuatu",
+   "ja": "バヌアツ"
+  }
+ },
+ {
+  "id": "tahu",
+  "kind": "radio",
+  "name": "基督城 · Tahu FM",
+  "line": "南岛 Ngāi Tahu 部落的台",
+  "tz": "Pacific/Auckland",
+  "lat": -43.53,
+  "lng": 172.64,
+  "url": "https://icast1.streamcom.net/TahuFM",
+  "mean": -12.2,
+  "fm": 107.6,
+  "from": {
+   "zh": "基督城",
+   "en": "Christchurch",
+   "ja": "クライストチャーチ"
+  }
+ },
+ {
+  "id": "tautoko",
+  "kind": "radio",
+  "name": "曼加穆卡 · Tautoko FM",
+  "line": "Tautoko，毛利语的支持",
+  "tz": "Pacific/Auckland",
+  "lat": -35.21,
+  "lng": 173.53,
+  "url": "https://icast1.streamcom.net/J_Tautoko.aac",
+  "mean": -15.6,
+  "fm": 107.7,
+  "from": {
+   "zh": "北地的曼加穆卡",
+   "en": "Mangamuka, Northland",
+   "ja": "ノースランドのマンガムカ"
+  }
+ },
+ {
+  "id": "raglan",
+  "kind": "radio",
+  "name": "拉格兰 · 社区台",
+  "line": "冲浪小镇",
+  "tz": "Pacific/Auckland",
+  "lat": -37.8,
+  "lng": 174.87,
+  "url": "https://s36.myradiostream.com/20712/;?type=http&nocache=1738237956",
+  "mean": -15.3,
+  "fm": 107.8,
+  "from": {
+   "zh": "拉格兰",
+   "en": "Raglan",
+   "ja": "ラグラン"
+  }
+ },
+ {
+  "id": "fijione",
+  "kind": "radio",
+  "name": "苏瓦 · Radio Fiji One",
+  "line": "说斐济语的台",
+  "tz": "Pacific/Fiji",
+  "lat": -18.14,
+  "lng": 178.44,
+  "url": "https://icecast1.sere.plus/RFOne",
+  "mean": -14.3,
+  "fm": 107.9,
+  "from": {
+   "zh": "斐济",
+   "en": "Fiji",
+   "ja": "フィジー"
+  }
+ }
+]
